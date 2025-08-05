@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .div{
+            height: 100px;
+            width: 100px;
+            background-color: chartreuse;
+            border-radius: 50%;
+           margin:  0 auto;
+            /* border: 3px solid black; */
+            overflow: hidden;
+            /* padding: 80px; */
+            box-shadow: 3px 3px 10px black, -3px -3px 10px black  ;
+            margin-top: 20px;
+            padding: 20px;
+   
+
+        }
+        .effect{
+            height: inherit;
+            width: inherit;
+            background-color: chartreuse;
+            border: 10px solid white;
+            border-radius: 50%;
+            /* padding: 80%; */
+        
+          
+            
+        }
+       
+        
+
+
+    </style>
+</head>
+<body>
+    
+
+    <h1 title="Akshay">hello Gayatri</h1>
+
+   <form action="" method=""  style="border: 2px solid; padding: 20px;">
+   
+    <label for="">Name</label>
+    <input type="text" name="name" pattern="[a-z]+" placeholder="enter your number"><br><br>
+
+    <label for="">mobile</label>
+    <input type="text" pattern="[0-9]{10}"  placeholder="enter your ph number"><br><br>
+
+    <label for="">Gender</label>
+    <input type="radio"  name="g"> Male
+     <input type="radio" name="g"> feMale<br><br>
+
+  <button type="submit">submit</button>
+  <button type="reset">reset</button>
+
+   </form>
+
+   <div class="div">
+    <div class="effect">
+    </div>
+   </div>
+
+   <table border="" cellspacing="3px" cellpadding="10px">
+     <tr>
+        <td>column 1</td>
+         <td>column 2</td>
+          <td>column 3 </td>
+     </tr>
+     <tr>
+        <td rowspan="2">row 1 Cell 1</td>
+         <td>row 1 cell 2</td>
+          <td>row 2 cell 3 </td>
+     </tr>
+     <tr>
+        
+         <td>row 2 cell 2</td>
+          <td>row 2cell 3 </td>
+     </tr>
+
+     <tr>
+        <td colspan="3">row 3 cell 1</td>
+      
+     </tr>
+   </table>
+
+
+
+
+</body>
+</html>

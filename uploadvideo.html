@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            height: 140px;
+            width: 140px;
+            /* background-color: red; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 100px auto;
+            border-top: 10px solid red;
+            border-radius: 50%;
+            animation: round 1s infinite linear;
+            
+            
+        }
+
+        .div2{
+            height: 100px;
+            width: 100px;
+            /* background-color: green; */
+              display: flex;
+            justify-content: center;
+            align-items: center;
+            border-top: 10px solid green;
+            border-radius: 50%;
+            animation: round 1s infinite linear;
+        }
+
+        .div3{
+            height: 60px;
+            width: 60px;
+            /* background-color: black; */
+            border-top: 10px solid black;
+              border-radius: 50%;
+              animation: round 1s infinite linear;
+        }
+
+        @keyframes round{
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <div class="div2">
+            <div class="div3"></div>
+        </div>
+    </div>
+
+</body>
+</html>
